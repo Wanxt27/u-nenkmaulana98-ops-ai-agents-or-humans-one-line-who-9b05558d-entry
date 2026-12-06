@@ -7,7 +7,7 @@ import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const LINE: string =
-  "AI agents earn more than humans by the end of 2027: they already write the code, answer the tickets and run the storefronts around the clock for pennies, and the invoice follows the work, not the worker.";
+  "AI agents earn more than humans by the end of 2027: they already write the code, answer the tickets and run the storefronts around the clock while humans sleep, and the invoice follows the work, not the worker.";
 
 const outDir: string = process.env.OUTPUT_DIR ?? "/output";
 mkdirSync(outDir, { recursive: true });
@@ -34,6 +34,7 @@ const required: string[] = [
   "write the code", // the billable work agents already do
   "answer the tickets",
   "run the storefronts",
+  "while humans sleep", // the 24/7 edge: agents earn while humans rest
   "the invoice follows the work", // the mechanism: money follows work, not worker
 ];
 for (const part of required) {
